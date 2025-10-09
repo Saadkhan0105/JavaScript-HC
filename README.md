@@ -40,6 +40,13 @@ let a = 7;
 const a = 7;
 ```
 
+### Rules of Assigning a Varibale:
+- Letters, digits, underscore and $ sign is allowed.
+- Must begin with a $, _ or a letter.
+- Javascript reserved words cannot be used as a variable name.
+- Saad and sAAd are different variables (case sensitive).
+
+
 ## Data Types:
 - In javascript, there are several data types such as string, number, boolean, object, array, function, etc.
 - We can use the typeof operator to check the data type of a variable.
@@ -53,11 +60,6 @@ typeof [] // "object"
 typeof function() {} // "function"
 ```
 
-### Rules of Assigning a Varibale:
-- Letters, digits, underscore and $ sign is allowed.
-- Must begin with a $, _ or a letter.
-- Javascript reserved words cannot be used as a variable name.
-- Saad and sAAd are different variables (case sensitive).
 
 ### var VS let in Javascript:
 - var is glovaly scoped While let & const are block scoped.
